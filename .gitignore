@@ -1,0 +1,19 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Variables de entorno
+.env
+
+# Videos y renderizados generados
+output/
+recursos/
+
+# Archivos temporales del sistema
+Thumbs.db
+.DS_Store
